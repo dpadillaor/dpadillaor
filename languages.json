@@ -1,0 +1,28 @@
+{
+ "shares": {
+  "TypeScript": 46.3,
+  "Python": 30.8,
+  "Rust": 10.1,
+  "JavaScript": 4.5,
+  "Dart": 4.2,
+  "Astro": 2.2,
+  "C++": 1.4,
+  "Other": 0.5
+ },
+ "bytes": {
+  "TypeScript": 4323097,
+  "Python": 2879408,
+  "Rust": 945399,
+  "JavaScript": 422520,
+  "Dart": 391268,
+  "Astro": 206953,
+  "C++": 129418,
+  "Shell": 27625,
+  "CMake": 7673,
+  "Makefile": 5018,
+  "Dockerfile": 4694,
+  "Perl": 252
+ },
+ "repositories": 17,
+ "private": 13
+}
