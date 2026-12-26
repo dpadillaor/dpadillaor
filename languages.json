@@ -1,0 +1,34 @@
+{
+ "shares": {
+  "TypeScript": 37.0,
+  "Python": 31.0,
+  "Rust": 19.6,
+  "JavaScript": 3.7,
+  "Kotlin": 3.6,
+  "Dart": 2.4,
+  "Astro": 1.2,
+  "Other": 1.5
+ },
+ "bytes": {
+  "TypeScript": 6139228,
+  "Python": 5156138,
+  "Rust": 3251876,
+  "JavaScript": 613657,
+  "Kotlin": 596442,
+  "Dart": 391268,
+  "Astro": 206953,
+  "C++": 129418,
+  "Shell": 68904,
+  "Jinja": 27545,
+  "CMake": 7673,
+  "Makefile": 5018,
+  "Java": 4872,
+  "Dockerfile": 4694,
+  "Batchfile": 1231,
+  "PowerShell": 1031,
+  "Mako": 615,
+  "Perl": 252
+ },
+ "repositories": 21,
+ "private": 15
+}
